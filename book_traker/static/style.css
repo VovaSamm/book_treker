@@ -1,0 +1,18 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: white; /* Белый фон по умолчанию */
+}
+
+.main-container {
+    height: 100vh; /* На весь экран */
+    background-image: url("book_traker/static/maxresdefault.jpg"); /* Путь к картинке */
+    background-size: cover; /* Растянуть */
+    background-position: center; /* Центрировать */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-size: 2em;
+    font-family: Arial, sans-serif;
+}
