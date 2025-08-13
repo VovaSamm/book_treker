@@ -6,7 +6,7 @@ body {
 
 .main-container {
     height: 100vh; /* На весь экран */
-    background-image: url("book_traker/static/maxresdefault.jpg"); /* Путь к картинке */
+    background-image: url("../images/maxresdefault.jpg"); /* Путь к картинке */
     background-size: cover; /* Растянуть */
     background-position: center; /* Центрировать */
     display: flex;
